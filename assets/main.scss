@@ -27,12 +27,6 @@ a:visited {
   color: #79c0ff;
 }
 
-.site-footer {
-  background-color: #161b22;
-  border-top: 1px solid #30363d;
-  color: #8b949e;
-}
-
 /* Dark code blocks for Python & C snippets */
 pre, code {
   background-color: #161b22;
@@ -60,7 +54,9 @@ pre, code {
   font-size: 1.15rem;
 }
 
-/* Hide the RSS subscribe link on the homepage */
+/* Hide footer and RSS subscribe link */
+.site-footer,
 .rss-subscribe {
   display: none;
 }
+
