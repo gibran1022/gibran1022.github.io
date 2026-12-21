@@ -2,4 +2,4 @@
 layout: home
 ---
 
-Welcome to my coding blog! i post my codes here. and writeups too(Still in progress). i post my codes and explain what each code does and bugs that may occur from those cods and how to patch them to prevent Black hat hackers.
+Hi! welcome to my Blog where i write explanations for each code. and in the future Writeups for HTB or CTF events.
