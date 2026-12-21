@@ -3,7 +3,7 @@
 
 @import "minima";
 
-/* Exact dark charcoal theme matching reference */
+/* Exact dark charcoal theme */
 body {
   background-color: #18181b;
   color: #e4e4e7;
@@ -27,15 +27,55 @@ a:visited {
   color: #93c5fd;
 }
 
-/* Dark code blocks for Python & C snippets */
-pre, code {
-  background-color: #27272a;
-  border: 1px solid #3f3f46;
+/* Clean dark code blocks (no white box or striped lines) */
+pre,
+.highlight,
+.highlighter-rouge .highlight,
+.highlight pre {
+  background-color: #1e1e24 !important;
+  border: 1px solid #2e2e36;
+  border-radius: 8px;
   color: #e4e4e7;
 }
 
-.highlight {
-  background: #27272a;
+pre code,
+.highlight code {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0;
+  color: inherit;
+}
+
+/* Inline single-backtick code */
+p code, li code {
+  background-color: #27272a;
+  border: 1px solid #3f3f46;
+  border-radius: 4px;
+  padding: 2px 6px;
+  color: #f472b6;
+}
+
+/* Readable dark-mode syntax highlighting colors */
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .ow {
+  color: #ff7b72 !important; /* keywords: def, if, return, not, or */
+}
+.highlight .nf, .highlight .fm {
+  color: #d2a8ff !important; /* function names: encryption, encrypt, decrypt */
+}
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .se, .highlight .sh, .highlight .si, .highlight .sx, .highlight .sr {
+  color: #a5d6ff !important; /* strings */
+}
+.highlight .nb, .highlight .bp {
+  color: #79c0ff !important; /* built-ins: isinstance, int, bool, print, str */
+}
+.highlight .mi, .highlight .mf, .highlight .mh, .highlight .mo, .highlight .kc {
+  color: #79c0ff !important; /* numbers & True/False */
+}
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs {
+  color: #8b949e !important; /* comments */
+}
+.highlight .o, .highlight .p {
+  color: #e4e4e7 !important; /* operators & punctuation */
 }
 
 /* Push header title further left and navigation links further right */
