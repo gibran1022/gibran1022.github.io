@@ -3,39 +3,39 @@
 
 @import "minima";
 
-/* Dark mode styling */
+/* Exact dark charcoal theme matching reference */
 body {
-  background-color: #0d1117;
-  color: #e6edf3;
+  background-color: #18181b;
+  color: #e4e4e7;
 }
 
 .site-header {
-  background-color: #161b22;
-  border-top: 5px solid #30363d;
-  border-bottom: 1px solid #30363d;
+  background-color: #18181b;
+  border-top: none;
+  border-bottom: 1px solid #27272a;
 }
 
 .site-title, .site-title:visited, .site-nav .page-link {
-  color: #f0f6fc;
+  color: #e4e4e7;
 }
 
 a {
-  color: #58a6ff;
+  color: #60a5fa;
 }
 
 a:visited {
-  color: #79c0ff;
+  color: #93c5fd;
 }
 
 /* Dark code blocks for Python & C snippets */
 pre, code {
-  background-color: #161b22;
-  border: 1px solid #30363d;
-  color: #e6edf3;
+  background-color: #27272a;
+  border: 1px solid #3f3f46;
+  color: #e4e4e7;
 }
 
 .highlight {
-  background: #161b22;
+  background: #27272a;
 }
 
 /* Push header title further left and navigation links further right */
@@ -46,12 +46,54 @@ pre, code {
   padding-right: 40px;
 }
 
-/* Center ONLY the welcome paragraph near the top, keep Posts left-aligned */
+/* Center ONLY the welcome paragraph near the top */
 .home > p:first-of-type {
   text-align: center;
   margin-top: 20px;
-  margin-bottom: 45px;
+  margin-bottom: 50px;
   font-size: 1.15rem;
+  color: #e4e4e7;
+}
+
+/* Reference-style post list layout */
+.post-list {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.post-list > li {
+  margin-bottom: 36px;
+}
+
+.post-list h3 {
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.post-link, .post-link:visited {
+  color: #e4e4e7 !important;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.post-link:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.post-desc {
+  color: #71717a;
+  font-size: 1.05rem;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.post-meta {
+  color: #a1a1aa;
+  font-size: 0.9rem;
+  display: block;
 }
 
 /* Hide footer and RSS subscribe link */
