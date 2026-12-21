@@ -59,3 +59,8 @@ pre, code {
   margin-bottom: 45px;
   font-size: 1.15rem;
 }
+
+/* Hide the RSS subscribe link on the homepage */
+.rss-subscribe {
+  display: none;
+}
