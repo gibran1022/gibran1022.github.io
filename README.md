@@ -1,7 +1,10 @@
 ---
 layout: page
-title: "About"
+title: "About me"
 permalink: /about/
 ---
 
-Hi! I'm Gibran. I write Python and C code, C code are soon to be posted. Im still learning.
+Hi! I'm Gibran. 
+I am someone passionate in the world of coding. prominently CyberSecurity. 
+I play games and is a diebard Marvel Fan.
+Free 24 Hours on weekends.
