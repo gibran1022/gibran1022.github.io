@@ -4,7 +4,10 @@ title: "About me"
 permalink: /about/
 ---
 
-Hi! I'm Gibran. 
-I am someone passionate in the world of coding. prominently CyberSecurity. 
-I play games and is a diebard Marvel Fan.
-Free 24 Hours on weekends.
+Hi! I'm Gibran.
+
+I write Python and C code, and this blog is where I explain how my scripts work.
+
+In the future, I'll also post CTF writeups here.
+
+I am very intrested in CyberSecurity and is willing to learn.
