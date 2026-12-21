@@ -44,29 +44,6 @@ pre, code {
   background: #161b22;
 }
 
-/* Center the homepage content vertically and horizontally */
-.page-content {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: calc(100vh - 180px);
-}
-
-.page-content .wrapper {
-  width: 100%;
-  max-width: 700px;
-}
-
-.home {
-  text-align: center;
-}
-
-.post-list {
-  list-style: none;
-  margin-left: 0;
-  padding-left: 0;
-}
-
 /* Push header title further left and navigation links further right */
 .site-header .wrapper {
   max-width: 1200px !important;
@@ -75,3 +52,10 @@ pre, code {
   padding-right: 40px;
 }
 
+/* Center ONLY the welcome paragraph near the top, keep Posts left-aligned */
+.home > p:first-of-type {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 45px;
+  font-size: 1.15rem;
+}
