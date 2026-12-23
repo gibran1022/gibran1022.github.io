@@ -5,6 +5,7 @@ permalink: /challenges/
 ---
 
 Think you can solve these? Submit your flag or answer below!
+Remember its a CTF😉
 
 ### Challenge 1:
 105, 126, 108, 81, 108, 102, 107, 109, 117, 
@@ -16,10 +17,10 @@ Think you can solve these? Submit your flag or answer below!
 
   <label>Challenge Name</label>
   <select name="challenge">
-    <option value="Challenge 1: Caesar's Secret">Challenge 1: Caesar's Secret</option>
+    <option value="Challenge 1: Binary">Challenge 1: Binary</option>
   </select>
 
-  <label>Your Answer / Flag</label>
+  <label>Your Answer</label>
   <input type="text" name="answer" placeholder="flag{...} or plaintext" required>
 
   <button type="submit">Submit Answer</button>
