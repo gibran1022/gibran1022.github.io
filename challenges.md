@@ -5,9 +5,10 @@ permalink: /challenges/
 ---
 
 Think you can solve these? Submit your flag or answer below!
-Remember its a CTF😉
+Remember its a CTF{}😉
 
-### Challenge 1:
+### Challenge 1: eXclusive Secret
+
 105, 126, 108, 81, 108, 102, 107, 109, 117, 
 99, 121, 117, 105, 101, 101, 102, 87
 
