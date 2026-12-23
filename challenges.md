@@ -21,7 +21,7 @@ Remember its a CTF😉
   </select>
 
   <label>Your Answer</label>
-  <input type="text" name="answer" placeholder="flag{...} or plaintext" required>
+  <input type="text" name="answer" placeholder="You'r flag" required>
 
   <button type="submit">Submit Answer</button>
 </form>
