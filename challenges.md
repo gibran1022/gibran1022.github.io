@@ -18,7 +18,7 @@ Remember its CTF style😉
 
   <label>Challenge Name</label>
   <select name="challenge">
-    <option value="Challenge 1">Challenge 1</option>
+    <option value="exclusive Secret">exclusive Secret</option>
   </select>
 
   <label>Your Answer</label>
