@@ -161,58 +161,91 @@ p code, li code {
   display: block;
 }
 
-/* Dark mode challenge submission form */
+/* Sleek dark-mode challenge submission form */
 .challenge-form {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  max-width: 480px;
-  margin-top: 24px;
-  padding: 22px;
+  width: 100%;
+  max-width: 520px;
+  margin-top: 28px;
+  padding: 24px;
   background-color: #1e1e24;
   border: 1px solid #2e2e36;
-  border-radius: 8px;
+  border-radius: 10px;
+}
+
+.challenge-form * {
+  box-sizing: border-box;
 }
 
 .challenge-form label {
+  display: block;
+  margin-top: 14px;
+  margin-bottom: 6px;
   font-weight: 600;
-  font-size: 0.95rem;
-  color: #e4e4e7;
+  font-size: 0.9rem;
+  color: #a1a1aa;
+}
+
+.challenge-form label:first-of-type {
+  margin-top: 0;
 }
 
 .challenge-form input,
 .challenge-form select {
-  padding: 10px 12px;
-  background-color: #18181b;
-  border: 1px solid #3f3f46;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  background-color: #18181b !important;
+  border: 1px solid #3f3f46 !important;
   border-radius: 6px;
-  color: #e4e4e7;
+  color: #e4e4e7 !important;
   font-family: inherit;
   font-weight: 500;
   font-size: 0.95rem;
+  line-height: 42px;
+}
+
+.challenge-form select {
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23a1a1aa' height='20' viewBox='0 0 24 24' width='20' xmlns='http://w3.org'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  cursor: pointer;
+}
+
+.challenge-form input::placeholder {
+  color: #71717a;
 }
 
 .challenge-form input:focus,
 .challenge-form select:focus {
   outline: none;
-  border-color: #60a5fa;
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.15);
 }
 
 .challenge-form button {
-  margin-top: 8px;
-  padding: 11px 16px;
-  background-color: #2563eb;
-  color: #ffffff;
+  width: 100%;
+  height: 42px;
+  margin-top: 20px;
+  background-color: #e4e4e7;
+  color: #18181b;
   font-family: inherit;
   font-weight: 700;
   font-size: 0.95rem;
   border: none;
   border-radius: 6px;
   cursor: pointer;
+  transition: background-color 0.15s ease;
 }
 
 .challenge-form button:hover {
-  background-color: #1d4ed8;
+  background-color: #ffffff;
 }
 
 /* Hide footer and RSS subscribe link */
