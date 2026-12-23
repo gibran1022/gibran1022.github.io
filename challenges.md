@@ -7,7 +7,7 @@ permalink: /challenges/
 Think you can solve these? Submit your flag or answer below!  
 Remember it's CTF style😉
 
-### Challenge 1: exclusive Secret
+### Challenge 1: Flag
 
 105, 126, 108, 81, 108, 102, 107, 109, 117, 
 99, 121, 117, 105, 101, 101, 102, 87
@@ -18,7 +18,7 @@ Remember it's CTF style😉
 
   <label for="challenge">Challenge Name</label>
   <select id="challenge" name="challenge">
-    <option value="exclusive Secret">exclusive Secret</option>
+    <option value="Flag">Flag</option>
   </select>
 
   <label for="answer">Your Answer</label>
