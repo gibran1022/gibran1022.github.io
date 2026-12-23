@@ -5,7 +5,7 @@ permalink: /challenges/
 ---
 
 Think you can solve these? Submit your flag or answer below!
-Remember its a CTF{}😉
+Remember its a CTF😉
 
 ### Challenge 1: exclusive Secret
 
