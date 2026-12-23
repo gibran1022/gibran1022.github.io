@@ -28,9 +28,10 @@ Remember it's CTF style😉
   <div id="flag-status" class="flag-status"></div>
 </form>
 
+{::nomarkdown}
 <script>
   const FLAG_HASHES = {
-    "exclusive Secret": [
+    ASCII": [
       "1c2052730ef619697569c91c41972a02d2a5b3109a04057f38fbfca322a2b70c",
       "cb44c0d382d545c83a53f0ca2871b6e96a820cfe415191c19f2c6ff61b5b80ad",
       "74606f5d59b03bdf87fdbd68594e52976bcdf119d7225be90fed0b7fc9f956c3",
@@ -45,30 +46,35 @@ Remember it's CTF style😉
     return hashArray.map(b => b.toString(16).padStart(2, "0")).join("");
   }
 
-  document.getElementById("challenge-form").addEventListener("submit", async function(e) {
-    e.preventDefault();
-    const form = e.target;
-    const challenge = document.getElementById("challenge").value;
-    const answer = document.getElementById("answer").value;
-    const statusBox = document.getElementById("flag-status");
+  document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("challenge-form");
+    if (!form) return;
 
-    const userHash = await sha256(answer);
-    const validHashes = FLAG_HASHES[challenge] || [];
+    form.addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const challenge = document.getElementById("challenge").value.trim();
+      const answer = document.getElementById("answer").value;
+      const statusBox = document.getElementById("flag-status");
 
-    if (validHashes.includes(userHash)) {
-      statusBox.textContent = "Correct flag! Logging your solve...";
-      statusBox.className = "flag-status success";
+      const userHash = await sha256(answer);
+      const validHashes = FLAG_HASHES[challenge] || [];
 
-      await fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { "Accept": "application/json" }
-      });
+      if (validHashes.includes(userHash)) {
+        statusBox.textContent = "Correct flag! Logging your solve...";
+        statusBox.className = "flag-status success";
 
-      statusBox.textContent = "Correct flag! Your solve has been recorded.";
-    } else {
-      statusBox.textContent = "Incorrect flag. Try again!";
-      statusBox.className = "flag-status error";
-    }
+        await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { "Accept": "application/json" }
+        });
+
+        statusBox.textContent = "Correct flag! Your solve has been recorded.";
+      } else {
+        statusBox.textContent = "Incorrect flag. Try again!";
+        statusBox.className = "flag-status error";
+      }
+    });
   });
 </script>
+{:/nomarkdown}
