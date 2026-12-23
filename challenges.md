@@ -13,7 +13,7 @@ Remember it's CTF style😉
 99, 121, 117, 105, 101, 101, 102, 87
 
 <form id="challenge-form" action="https://formspree.io" method="POST" class="challenge-form">
-  <label for="name">Your Name / Handle</label>
+  <label for="name">Your Name</label>
   <input type="text" id="name" name="name" placeholder="e.g., hacker123" required>
 
   <label for="challenge">Challenge Name</label>
