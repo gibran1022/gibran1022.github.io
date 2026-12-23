@@ -17,7 +17,7 @@ Remember its a CTF😉
 
   <label>Challenge Name</label>
   <select name="challenge">
-    <option value="Challenge 1: Binary">Challenge 1: Binary</option>
+    <option value="Challenge 1">Challenge 1</option>
   </select>
 
   <label>Your Answer</label>
