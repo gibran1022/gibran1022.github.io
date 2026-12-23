@@ -31,7 +31,7 @@ Remember it's CTF style😉
 {::nomarkdown}
 <script>
   const FLAG_HASHES = {
-    ASCII": [
+    "ASCII": [
       "1c2052730ef619697569c91c41972a02d2a5b3109a04057f38fbfca322a2b70c",
       "cb44c0d382d545c83a53f0ca2871b6e96a820cfe415191c19f2c6ff61b5b80ad",
       "74606f5d59b03bdf87fdbd68594e52976bcdf119d7225be90fed0b7fc9f956c3",
