@@ -10,7 +10,7 @@ Remember it's CTF style😉
 ### Challenge 1: exclusive Secret
 
 105, 126, 108, 81, 108, 102, 107, 109, 117, 
-99, 21, 117, 105, 101, 101, 102, 87
+99, 121, 117, 105, 101, 101, 102, 87
 
 <form id="challenge-form" action="https://formspree.io" method="POST" class="challenge-form">
   <label for="name">Your Name / Handle</label>
