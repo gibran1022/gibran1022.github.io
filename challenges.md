@@ -28,6 +28,13 @@ To get the actual flag you need to write your own Code and Decrypt whatever outp
 all of this is solveable inside onlinegdb.com
 Copy and paste the following code inside onlinegdb.com and click run(Select a language first which is C).
 
+Concepts used: 
+XOR encryption: Cryptography🔐
+Hexadecimal encoding:	Data encoding🔣
+Changing XOR key:	Symmetric encryption🔑
+Password condition:	Reverse engineering⚙️
+Program analysis:	Binary analysis🔢
+
 ```c
 #include <stdio.h>
 #include <string.h>
