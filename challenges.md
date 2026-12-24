@@ -15,10 +15,11 @@ Remember it's CTF style😉
 ```
 
 <details class="challenge-box">
-  <summary>Challenge 2: Multiple layer encryption (Click to view code)</summary>
+  <summary>Challenge 2: Multiple layer encryption (Click to view code) IRENE!</summary>
   <div class="challenge-box-content" markdown="1">
 
 Analyze the C source code below to recover the hidden flag:
+The flag starts with CTF{}. Find the char inside of the curly brackets. Goodluck! 
 
 ```c
 #include <stdio.h>
@@ -34,7 +35,7 @@ int main() {
     };
 
     char input[32];
-    //IRENE!
+    
     printf("Enter password: ");
 
     if (scanf("%31s", input) != 1) {
