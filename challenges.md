@@ -5,7 +5,6 @@ permalink: /challenges/
 ---
 
 Think you can solve these? Submit your flag or answer below!  
-Remember it's CTF style😉
 
 ### Challenge 1: ASCII
 
@@ -19,7 +18,10 @@ Remember it's CTF style😉
   <div class="challenge-box-content" markdown="1">
 
 Analyze the C source code below to recover the hidden flag:  
-The flag starts with `CTF{}`. Find the char inside of the curly brackets. Good luck! 
+The flag starts with `CTF{}`. Find the char inside of the curly brackets. Good luck!
+To use this code and get the output use Online GDB to run the code and get the output.
+remember its 2 Layer Encryption😉.
+all of this is solveable inside onlinegdb.com 
 
 ```c
 #include <stdio.h>
@@ -45,7 +47,7 @@ int main() {
     if (strcmp(input, "") == 0) {
 
         printf("Access granted!\n");
-        printf("Encrypted payload [L2]: ");
+        printf("Encrypted payload LAYER 2: ");
 
         for (int i = 0; i < sizeof(F); i++) {
             unsigned char encoded = F[i] ^ (0x5A + i * 3);
