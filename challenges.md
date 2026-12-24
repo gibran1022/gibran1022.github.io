@@ -14,19 +14,17 @@ Think you can solve these? Submit your flag or answer below!
 ```
 
 <details class="challenge-box">
-  <summary>Challenge 2: Reverse Engineering – Multi-Layer Encryption (IRENE!)</summary>
+  <summary>Challenge 2 — Reverse Engineering(IRENE!)</summary>
   <div class="challenge-box-content" markdown="1">
 
-Analyze the C source code below to recover the hidden flag:  
-The flag starts with `CTF{}`. Find the char inside of the curly brackets. Good luck!
-To use this code and get the output use Online GDB to run the code and get the output.
+Encryption: 3 Layers
 
-remember its 2 Layer Encryption😉.
+The provided C source code only reveals the third encryption layer. The remaining encryption logic is hidden within the reference source.
 
-To get the actual flag you need to write your own Code and Decrypt whatever output you got and obtain `CTF{........}`.
+Your mission: Reverse-engineer the encryption process, identify all three layers, and recover the original flag.
 
-all of this is solveable inside onlinegdb.com
-Copy and paste the following code inside onlinegdb.com and click run(Select a language first which is C).
+Objective: Submit the recovered CTF{} flag using the submission form below.
+
 
 ### Concepts Used
 
@@ -62,7 +60,7 @@ int main() {
     if (strcmp(input, "") == 0) {
 
         printf("Access granted!\n");
-        printf("Encrypted payload LAYER 2: ");
+        printf("Encrypted payload: ");
 
         for (int i = 0; i < sizeof(F); i++) {
             unsigned char encoded = F[i] ^ (0x5A + i * 3);
@@ -83,6 +81,46 @@ int main() {
     return 0;
 }
 ```
+Below is the full Encrpytion logic with every step compacted into 1 Script.
+
+<details>
+<summary>📄 View encryption reference (C source)</summary>
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    unsigned char F[] = {
+      // CTF{EXAMPLE_FLAG} 
+    };
+
+    unsigned char key[] = "IRENE!";
+    int length = sizeof(F);
+    int keyLength = strlen((char *)key);
+
+    printf("Encrypted payload [L3]:\n");
+
+    for (int i = 0; i < length; i++)
+    {
+        unsigned char layer1 = F[i] + i;
+        unsigned char layer2 = layer1 ^ key[i % keyLength];
+        unsigned char layer3 = layer2 ^ (0x5A + i * 3);
+
+        printf("%02X", layer3);
+
+        if (i % 4 == 3)
+            printf("-");
+    }
+
+    printf("\n");
+    printf("Integrity check: UNKNOWN\n");
+
+    return 0;
+}
+```
+</details>
 
   </div>
 </details>
