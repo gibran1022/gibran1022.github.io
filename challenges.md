@@ -33,7 +33,7 @@ The provided C source code only reveals the third encryption layer. The remainin
 |---|---|
 | XOR encryption 🔐 | Cryptography |
 | Hexadecimal encoding 🔣 | Data Encoding |
-| Changing XOR key 🔑 | Symetric Encryption |
+| Changing XOR key 🔑 | Symmetric Encryption |
 | Password condition ⚙️ | Reverse Engineering |
 | Program analysis 🔢 | Binary Analysis |
 
