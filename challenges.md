@@ -15,7 +15,7 @@ Remember it's CTF style😉
 ```
 
 <details class="challenge-box">
-  <summary>Challenge 2: Multiple layer encryption (Click to view code) IRENE!</summary>
+  <summary>Challenge 2: Reverse Engineering – Multi-Layer Encryption(IRENE!)</summary>
   <div class="challenge-box-content" markdown="1">
 
 Analyze the C source code below to recover the hidden flag:
@@ -77,7 +77,7 @@ int main() {
   <label for="challenge">Challenge Name</label>
   <select id="challenge" name="challenge">
     <option value="ASCII">Challenge 1: ASCII</option>
-    <option value="Multiple layer encryption">Challenge 2: Multiple layer encryption</option>
+    <option value="Multiple layer encryption">Challenge 2:Reverse Engineering – Multi-Layer Encryption</option>
   </select>
 
   <label for="answer">Your Answer</label>
