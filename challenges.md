@@ -122,8 +122,7 @@ int main()
 ```
 </details>
 
-  </div>
-</details>
+  
 
 <form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
   <label for="name">Your Name</label>
