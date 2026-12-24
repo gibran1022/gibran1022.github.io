@@ -15,11 +15,11 @@ Remember it's CTF style😉
 ```
 
 <details class="challenge-box">
-  <summary>Challenge 2: Reverse Engineering – Multi-Layer Encryption(IRENE!)</summary>
+  <summary>Challenge 2: Reverse Engineering – Multi-Layer Encryption (IRENE!)</summary>
   <div class="challenge-box-content" markdown="1">
 
-Analyze the C source code below to recover the hidden flag:
-The flag starts with CTF{}. Find the char inside of the curly brackets. Goodluck! 
+Analyze the C source code below to recover the hidden flag:  
+The flag starts with `CTF{}`. Find the char inside of the curly brackets. Good luck! 
 
 ```c
 #include <stdio.h>
@@ -70,14 +70,14 @@ int main() {
   </div>
 </details>
 
-<form id="challenge-form" action="https://formspree.io" method="POST" class="challenge-form">
+<form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
   <label for="name">Your Name</label>
   <input type="text" id="name" name="name" placeholder="e.g., hacker123" required>
 
   <label for="challenge">Challenge Name</label>
   <select id="challenge" name="challenge">
     <option value="ASCII">Challenge 1: ASCII</option>
-    <option value="Multiple layer encryption">Challenge 2:Reverse Engineering – Multi-Layer Encryption(IRENE!)</option>
+    <option value="Multiple layer encryption">Challenge 2: Reverse Engineering – Multi-Layer Encryption (IRENE!)</option>
   </select>
 
   <label for="answer">Your Answer</label>
@@ -148,4 +148,3 @@ int main() {
   });
 </script>
 {:/nomarkdown}
-
