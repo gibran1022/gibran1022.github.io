@@ -20,7 +20,9 @@ Think you can solve these? Submit your flag or answer below!
 Analyze the C source code below to recover the hidden flag:  
 The flag starts with `CTF{}`. Find the char inside of the curly brackets. Good luck!
 To use this code and get the output use Online GDB to run the code and get the output.
+
 remember its 2 Layer Encryption😉.
+
 all of this is solveable inside onlinegdb.com 
 
 ```c
