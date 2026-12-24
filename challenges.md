@@ -23,7 +23,9 @@ To use this code and get the output use Online GDB to run the code and get the o
 
 remember its 2 Layer Encryption😉.
 
-all of this is solveable inside onlinegdb.com 
+To get the actual flag you need to write your own Code and Decrypt whatever output you got and obtain `CTF{........}`.
+
+all of this is solveable inside onlinegdb.com
 
 ```c
 #include <stdio.h>
