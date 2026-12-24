@@ -30,13 +30,13 @@ Copy and paste the following code inside onlinegdb.com and click run(Select a la
 
 ### Concepts Used
 
-| Concept | Category |
-|:---|:---|
-| XOR encryption 🔐 | Cryptography |
-| Hexadecimal encoding 🔣 | Data Encoding |
-| Changing XOR key 🔑 | Symmetric Encryption |
-| Password condition ⚙️ | Reverse Engineering |
-| Program analysis 🔢 | Binary Analysis |
+| **Concept** | **Category** |
+|---|---|
+| **XOR encryption 🔐** | **Cryptography** |
+| **Hexadecimal encoding 🔣** | **Data Encoding** |
+| **Changing XOR key 🔑** | **Symmetric Encryption** |
+| **Password condition ⚙️** | **Reverse Engineering** |
+| **Program analysis 🔢** | **Binary Analysis** |
 
 ```c
 #include <stdio.h>
