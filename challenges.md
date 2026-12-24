@@ -1,40 +1,43 @@
+
 ---
 layout: page
 title: Challenges
 permalink: /challenges/
 ---
 
-Think you can solve these? Submit your flag or answer below!  
+Think you can solve these? Submit your flag or answer below!
 
 ### Challenge 1: ASCII
 
 ```text
-105, 126, 108, 81, 108, 102, 107, 109, 117, 
+105, 126, 108, 81, 108, 102, 107, 109, 117,
 99, 121, 117, 105, 101, 101, 102, 87
 ```
 
 <details class="challenge-box">
-  <summary>Challenge 2 — Reverse Engineering(IRENE!)</summary>
-  <div class="challenge-box-content" markdown="1">
+<summary>Challenge 2 — Reverse Engineering (IRENE!)</summary>
 
-Encryption: 3 Layers
+<div class="challenge-box-content">
+
+### Challenge 2: 3 Layers Encryption
 
 The provided C source code only reveals the third encryption layer. The remaining encryption logic is hidden within the reference source.
 
-Your mission: Reverse-engineer the encryption process, identify all three layers, and recover the original flag.
+**Your mission:** Reverse-engineer the encryption process, identify all three layers, and recover the original flag.
 
-Objective: Submit the recovered CTF{} flag using the submission form below.
-
+**Objective:** Submit the recovered `CTF{}` flag using the submission form below.
 
 ### Concepts Used
 
-| **Concept** | **Category** |
+| Concept | Category |
 |---|---|
-| **XOR encryption 🔐** | **Cryptography** |
-| **Hexadecimal encoding 🔣** | **Data Encoding** |
-| **Changing XOR key 🔑** | **Symmetric Encryption** |
-| **Password condition ⚙️** | **Reverse Engineering** |
-| **Program analysis 🔢** | **Binary Analysis** |
+| XOR encryption 🔐 | Cryptography |
+| Hexadecimal encoding 🔣 | Data Encoding |
+| Changing XOR key 🔑 | Symmetric Encryption |
+| Password condition ⚙️ | Reverse Engineering |
+| Program analysis 🔢 | Binary Analysis |
+
+### Challenge Source Code
 
 ```c
 #include <stdio.h>
@@ -50,7 +53,7 @@ int main() {
     };
 
     char input[32];
-    
+
     printf("Enter password: ");
 
     if (scanf("%31s", input) != 1) {
@@ -74,6 +77,7 @@ int main() {
 
         printf("\n");
         printf("Integrity check: UNKNOWN\n");
+
     } else {
         printf("Access denied.\n");
     }
@@ -81,7 +85,8 @@ int main() {
     return 0;
 }
 ```
-Below is the full Encrpytion logic with every step compacted into 1 Script.
+
+Below is the full encryption logic, with all three steps combined into one script.
 
 <details>
 <summary>📄 View encryption reference (C source)</summary>
@@ -93,10 +98,11 @@ Below is the full Encrpytion logic with every step compacted into 1 Script.
 int main()
 {
     unsigned char F[] = {
-      // CTF{EXAMPLE_FLAG} 
+        // EMPTY ON PURPOSE
     };
 
     unsigned char key[] = "IRENE!";
+
     int length = sizeof(F);
     int keyLength = strlen((char *)key);
 
@@ -120,30 +126,39 @@ int main()
     return 0;
 }
 ```
+
 </details>
 
-  
+</div>
+</details>
+
+---
+
+### Submit Your Flag
 
 <form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
-  <label for="name">Your Name</label>
-  <input type="text" id="name" name="name" placeholder="e.g., hacker123" required>
 
-  <label for="challenge">Challenge Name</label>
-  <select id="challenge" name="challenge">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" placeholder="e.g., hacker123" required>
+
+<label for="challenge">Challenge Name</label>
+<select id="challenge" name="challenge">
     <option value="ASCII">Challenge 1: ASCII</option>
-    <option value="Multiple layer encryption">Challenge 2: Reverse Engineering – Multi-Layer Encryption (IRENE!)</option>
-  </select>
+    <option value="Multiple layer encryption">Challenge 2: 3 Layer Encrpytion</option>
+</select>
 
-  <label for="answer">Your Answer</label>
-  <input type="text" id="answer" name="answer" placeholder="Your flag" required>
+<label for="answer">Your Answer</label>
+<input type="text" id="answer" name="answer" placeholder="Your flag" required>
 
-  <button type="submit">Submit Answer</button>
-  <div id="flag-status" class="flag-status"></div>
+<button type="submit">Submit Answer</button>
+
+<div id="flag-status" class="flag-status"></div>
+
 </form>
 
 {::nomarkdown}
 <script>
-  
+
 const FLAG_HASHES = {
   "ASCII": [
     "1c2052730ef619697569c91c41972a02d2a5b3109a04057f7f38fbfca322a2b70c"
@@ -156,19 +171,23 @@ const FLAG_HASHES = {
 async function sha256(message) {
   const msgBuffer = new TextEncoder().encode(message.trim());
   const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
+
   return Array.from(new Uint8Array(hashBuffer))
     .map(b => b.toString(16).padStart(2, "0"))
     .join("");
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+
   const form = document.getElementById("challenge-form");
+
   if (!form) return;
 
   const button = form.querySelector('button[type="submit"]');
   const statusBox = document.getElementById("flag-status");
 
   form.addEventListener("submit", async function(e) {
+
     e.preventDefault();
 
     if (button.disabled) return;
@@ -176,16 +195,20 @@ document.addEventListener("DOMContentLoaded", () => {
     button.disabled = true;
 
     try {
+
       const challenge = document.getElementById("challenge").value.trim();
       const answer = document.getElementById("answer").value;
 
       const userHash = await sha256(answer);
       const validHashes = FLAG_HASHES[challenge] || [];
+
       const isCorrect = validHashes.includes(userHash);
 
       if (!isCorrect) {
+
         statusBox.textContent = "Incorrect flag. Try again!";
         statusBox.className = "flag-status error";
+
         return;
       }
 
@@ -198,7 +221,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const response = await fetch(form.action, {
         method: "POST",
         body: formData,
-        headers: { "Accept": "application/json" }
+        headers: {
+          "Accept": "application/json"
+        }
       });
 
       if (!response.ok) {
@@ -207,17 +232,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
       statusBox.textContent = "Correct flag! Your solve has been recorded.";
       statusBox.className = "flag-status success";
+
       form.reset();
 
     } catch (err) {
+
       console.error(err);
+
       statusBox.textContent = "Something went wrong. Please try again.";
       statusBox.className = "flag-status error";
 
     } finally {
+
       button.disabled = false;
+
     }
+
   });
+
 });
 
 </script>
