@@ -253,3 +253,48 @@ p code, li code {
 .rss-subscribe {
   display: none;
 }
+/* Collapsible challenge accordion */
+.challenge-box {
+  background-color: #1e1e24;
+  border: 1px solid #2e2e36;
+  border-radius: 8px;
+  margin-top: 20px;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.challenge-box summary {
+  padding: 14px 18px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #e4e4e7;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.challenge-box summary::-webkit-details-marker {
+  display: none;
+}
+
+.challenge-box summary::after {
+  content: "+";
+  font-size: 1.3rem;
+  color: #60a5fa;
+  font-weight: 700;
+}
+
+.challenge-box[open] summary::after {
+  content: "−";
+}
+
+.challenge-box[open] summary {
+  border-bottom: 1px solid #2e2e36;
+}
+
+.challenge-box-content {
+  padding: 16px 18px;
+}
+
