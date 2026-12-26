@@ -4,7 +4,7 @@ title: Flag submissions
 permalink: /submit/
 ---
 
-Hi! This is where you submit CTF Flags.
+Think you've cracked it? Prove it. Drop the flag below!
 
 {::nomarkdown}
 <form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
