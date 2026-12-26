@@ -27,7 +27,7 @@ Think you've got these? Head over to the Submission tab to submit your flag!
 </details>
 
 <details class="challenge-box" markdown="1">
-<summary>Challenge 2 — Reverse Engineering</summary>
+<summary>Challenge 2 — Cryptanalysis</summary>
 <div class="challenge-box-content" markdown="1">
 
 ### Challenge 2: Cryptanalysis
