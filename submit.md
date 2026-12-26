@@ -29,7 +29,7 @@ Think you've cracked it? Prove it. Drop the flag below!
 
 const FLAG_HASHES = {
   "ASCII": [
-    "1c2052730ef619697569c91c41972a02d2a5b3109a04057f7f38fbfca322a2b70c"
+    "1c2052730ef619697569c91c41972a02d2a5b3109a04057f38fbfca322a2b70c"
   ],
   "Multiple layer encryption": [
     "6916de7f7a44e3114bcd35ad2b03c047e1409221e7ec1231b556ea6a8ec5c841"
