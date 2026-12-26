@@ -95,7 +95,7 @@ A sticky note beside her monitor contained the following:
 
 Another recovered document mentioned that her first project was called *Project Eclipse*, which began in 2021.
 
-However, a colleague recalled Irene repeatedly saying:
+Irene's friend keep saying:
 
 *"Six characters. No spaces. An exclamation mark at the end. If you know where to look, you'll know what I mean."*
 
