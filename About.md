@@ -4,7 +4,7 @@ title: "About me"
 permalink: /about/
 ---
 
-<div class="about-page">
+<div class="about-page" markdown="1">
 
 Hi! I'm Gibran.
 
