@@ -80,7 +80,7 @@ int main() {
 </details>
 
 <details markdown="1">
-<summary>Investigation.txt📝</summary>
+<summary>📝Investigation.txt</summary>
 
 
 **CLASSIFIED INTERNAL INVESTIGATION**
