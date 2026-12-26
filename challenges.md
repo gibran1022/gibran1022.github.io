@@ -4,6 +4,9 @@ title: Challenges
 permalink: /challenges/
 ---
 
+<div class="challenges-page">
+
+    
 Think you've got these? Head over to the Submission tab to submit your flag!
 
 <details class="challenge-box" markdown="1">
@@ -133,6 +136,8 @@ Irene's friend keep saying:
 
 
 </details>
+
+</div>
 
 </div>
 </details>
