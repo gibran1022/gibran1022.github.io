@@ -44,7 +44,7 @@ int main() {
         return 1;
     }
 
-    if (strcmp(input, "A") == 0) {
+    if (strcmp(input, "") == 0) {
         printf("Access granted!\n");
         printf("Encrypted payload: ");
         for (int i = 0; i < sizeof(F); i++) {
