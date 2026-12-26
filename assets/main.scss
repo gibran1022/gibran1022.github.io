@@ -464,3 +464,11 @@ li code {
 .challenges-page h1 {
   text-align: center !important;
 }
+
+/* =================================
+   CHALLENGES PAGE TITLE
+================================= */
+
+.post:has(.challenges-page) .post-title {
+  text-align: center !important;
+}
