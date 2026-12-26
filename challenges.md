@@ -4,7 +4,7 @@ title: Challenges
 permalink: /challenges/
 ---
 
-Think you can solve these? Submit your flag or answer below!
+Think you can solve these? Submit your Flag on the submission Tab.
 
 <details class="challenge-box" markdown="1">
 <summary>Challenge 1 — ASCII</summary>
