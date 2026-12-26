@@ -422,5 +422,10 @@ li code {
 
 /* Center the automatically generated page title */
 .page-content:has(.submission-page) .post-title {
-  text-align: center !important;
+    text-align: center !important;
+}
+
+/* Center the generated About Me page title */
+.post:has(.about-page) .post-title {
+    text-align: center !important;
 }
