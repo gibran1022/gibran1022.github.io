@@ -17,7 +17,7 @@ Think you've got these? Head over to the Submission tab to submit your flag!
 
 **Your mission:** Use the ASCII given and recover the flag.
 
-**Objective:** Submit the recovered `CTF{}` flag using the submission form below.
+**Objective:** Submit the recovered `CTF{}` flag using the submission form.
 
 105, 126, 108, 81, 108, 102, 107, 109, 117,
 99, 121, 117, 105, 101, 101, 102, 87
@@ -34,7 +34,7 @@ Think you've got these? Head over to the Submission tab to submit your flag!
 
 **Your mission:** Reverse-engineer the encryption process and recover the flag.
 
-**Objective:** Submit the recovered `CTF{}` flag using the submission form below.
+**Objective:** Submit the recovered `CTF{}` flag using the submission form.
 
 ### Challenge Source Code
 
