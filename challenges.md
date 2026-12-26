@@ -30,7 +30,7 @@ Think you've got these? Head over to the Submission tab to submit your flag!
 <summary>Challenge 2 — Reverse Engineering</summary>
 <div class="challenge-box-content" markdown="1">
 
-### Challenge 2: 3 Layers Encryption
+### Challenge 2: Cryptanalysis
 
 **Your mission:** Reverse-engineer the encryption process and recover the flag.
 
