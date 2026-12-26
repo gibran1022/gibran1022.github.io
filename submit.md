@@ -4,6 +4,8 @@ title: Flag submissions
 permalink: /submit/
 ---
 
+<div class="submission-page">
+
 Think you've cracked it? Prove it. Drop the flag below!
 
 {::nomarkdown}
@@ -117,6 +119,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
   });
+
+  </div>
 
 });
 
