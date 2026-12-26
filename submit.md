@@ -8,7 +8,6 @@ permalink: /submit/
 
 Think you've cracked it? Prove it. Drop the flag below!
 
-{::nomarkdown}
 <form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
   <label for="name">Your Name</label>
   <input type="text" id="name" name="name" placeholder="e.g., hacker123" required>
@@ -124,6 +123,5 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 </script>
-{:/nomarkdown}
 
   </div>
