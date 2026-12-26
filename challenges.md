@@ -93,6 +93,10 @@ she is very good at subtraction and also indexes.
 
 She is soo obsessed with 3 Layer encryption.
 
+she keeps saying the F word.
+
+but i heard multiplying indexes are the best choices. 
+
 Her old workstation was registered under the username `IRENE_07`.
 
 She frequently mentioned her brother, whose name was Daniel. His birthday was June 18.
