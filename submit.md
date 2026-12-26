@@ -15,7 +15,7 @@ Think you've cracked it? Prove it. Drop the flag below!
   <label for="challenge">Challenge Name</label>
   <select id="challenge" name="challenge">
     <option value="ASCII">Challenge 1: ASCII</option>
-    <option value="Multiple layer encryption">Challenge 2: 3 Layer Encryption</option>
+    <option value="Multiple layer encryption">Challenge 2: Cryptanalysis</option>
   </select>
 
   <label for="answer">Your Answer</label>
