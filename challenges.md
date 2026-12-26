@@ -101,11 +101,9 @@ However, a colleague recalled Irene repeatedly saying:
 
 The last surviving message on her workstation contained only these words:
 
-**"A name, repeated in the archive, is not necessarily the answer. Look at what I left behind."**
 
 ---
 
-**End of recovered document.**
 
 
 </details>
