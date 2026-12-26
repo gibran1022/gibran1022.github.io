@@ -4,7 +4,7 @@ title: Challenges
 permalink: /challenges/
 ---
 
-<div class="challenges-page">
+<div class="challenges-page" markdown="1">
 
     
 Think you've got these? Head over to the Submission tab to submit your flag!
