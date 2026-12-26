@@ -116,7 +116,6 @@ Irene's friend keep saying:
 
 *"Six characters. No spaces. An exclamation mark at the end. If you know where to look, you'll know what I mean."*
 
-The last surviving message on her workstation contained only these words:
 
 
 ---
