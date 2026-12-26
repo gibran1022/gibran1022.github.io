@@ -19,10 +19,7 @@ Think you can solve these? Submit your flag or answer below!
 
 ### Challenge 2: 3 Layers Encryption (IRENE!)
 
-The provided C source code only reveals the third encryption layer. The remaining encryption logic is hidden within the reference source.
-
-**Your mission:** Reverse-engineer the encryption process, identify all three layers and obtain XOR Key Layer 2, and recover the original flag.
-
+**Your mission:** Reverse-engineer the encryption process and recover the flag.
 **Objective:** Submit the recovered `CTF{}` flag using the submission form below.
 
 ### Challenge Source Code
