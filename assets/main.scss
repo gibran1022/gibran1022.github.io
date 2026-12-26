@@ -1,7 +1,7 @@
 ---
 ---
 
-@import url('https://fonts.googleapis.com');
+@import url('https://googleapis.com');
 @import "minima";
 
 /* =================================
@@ -269,7 +269,7 @@ li code {
 
 .challenge-form select {
   padding-right: 36px;
-  background-image: url("data:image/svg+xml;utf8,<svg fill='%23a1a1aa' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23a1a1aa' height='20' viewBox='0 0 24 24' width='20' xmlns='http://w3.org'><path d='M7 10l5 5 5-5z'/></svg>");
   background-repeat: no-repeat;
   background-position: right 10px center;
   cursor: pointer;
@@ -316,6 +316,7 @@ li code {
   margin-top: 20px;
   margin-bottom: 24px;
   overflow: hidden;
+  text-align: left;
 }
 
 .challenge-box summary {
@@ -351,11 +352,11 @@ li code {
 
 .challenge-box-content {
   padding: 16px 18px;
+  text-align: left;
 }
 
 /* =================================
    ABOUT ME PAGE
-   Center container, left-align text
 ================================= */
 
 .about-page {
@@ -364,8 +365,9 @@ li code {
   margin-right: auto;
 }
 
+.post:has(.about-page) .post-title,
 .about-page h1 {
-  text-align: center;
+  text-align: center !important;
 }
 
 .about-page p,
@@ -376,28 +378,50 @@ li code {
 
 /* =================================
    CHALLENGES PAGE
-   Center heading and description
 ================================= */
 
-.challenges-page > h1,
-.challenges-page > p {
-  text-align: center;
+.page-content:has(.challenges-page) > .wrapper {
+  max-width: 1000px !important;
+  width: calc(100% - 40px);
+  box-sizing: border-box;
+}
+
+.page-content:has(.challenges-page) .post-title,
+.post:has(.challenges-page) .post-title,
+.challenges-page h1 {
+  text-align: center !important;
+  width: 100%;
+  display: block;
+}
+
+.challenges-page {
+  width: 100%;
+  text-align: left;
+}
+
+.challenges-page p {
+  text-align: left;
 }
 
 .challenges-page .challenge-box {
-  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* =================================
    FLAG SUBMISSIONS PAGE
-   Center everything except form contents
 ================================= */
+
+.page-content:has(.submission-page) .post-title,
+.post:has(.submission-page) .post-title,
+.submission-page h1 {
+  text-align: center !important;
+}
 
 .submission-page {
   text-align: center;
 }
 
-.submission-page h1,
 .submission-page p {
   text-align: center;
 }
@@ -424,51 +448,4 @@ li code {
 .site-footer,
 .rss-subscribe {
   display: none;
-}
-
-/* Center the automatically generated page title */
-.page-content:has(.submission-page) .post-title {
-    text-align: center !important;
-}
-
-/* Center the generated About Me page title */
-.post:has(.about-page) .post-title {
-    text-align: center !important;
-}
-
-/* =================================
-   CHALLENGES PAGE WIDTH
-================================= */
-
-.page-content:has(.challenges-page) > .wrapper {
-  max-width: 1000px !important;
-  width: calc(100% - 40px);
-  box-sizing: border-box;
-}
-
-.challenges-page {
-  width: 100%;
-}
-
-.challenges-page .challenge-box {
-  width: 100%;
-  box-sizing: border-box;
-}
-
-/* Center the automatically generated Challenges page title */
-.post:has(.challenges-page) .post-title {
-  text-align: center !important;
-}
-
-/* Center the Challenges page internal heading */
-.challenges-page h1 {
-  text-align: center !important;
-}
-
-/* =================================
-   CHALLENGES PAGE TITLE
-================================= */
-
-.post:has(.challenges-page) .post-title {
-  text-align: center !important;
 }
