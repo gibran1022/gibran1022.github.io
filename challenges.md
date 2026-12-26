@@ -62,7 +62,7 @@ int main() {
 ```
 
 <details markdown="1">
-<summary>Investigation.txt (C source)</summary>
+<summary>Investigation.txt📝</summary>
 
 
 **CLASSIFIED INTERNAL INVESTIGATION**
