@@ -14,7 +14,7 @@ Think you can solve these? Submit your flag or answer below!
 ```
 
 <details class="challenge-box" markdown="1">
-<summary>Challenge 2 — Reverse Engineering (IRENE!)</summary>
+<summary>Challenge 2 — Reverse Engineering</summary>
 <div class="challenge-box-content" markdown="1">
 
 ### Challenge 2: 3 Layers Encryption
