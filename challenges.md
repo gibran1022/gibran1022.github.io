@@ -87,6 +87,10 @@ Irene had a strange attachment to the number 42. She once said it was the answer
 
 Irene likes to shift the letter i using a caesar cipher.
 
+somehow shes also intrested in bytes?
+
+she is very good at subtraction and also indexes.
+
 She is soo obsessed with 3 Layer encryption.
 
 Her old workstation was registered under the username `IRENE_07`.
