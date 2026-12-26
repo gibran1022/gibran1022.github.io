@@ -454,3 +454,13 @@ li code {
   width: 100%;
   box-sizing: border-box;
 }
+
+/* Center the automatically generated Challenges page title */
+.post:has(.challenges-page) .post-title {
+  text-align: center !important;
+}
+
+/* Center the Challenges page internal heading */
+.challenges-page h1 {
+  text-align: center !important;
+}
