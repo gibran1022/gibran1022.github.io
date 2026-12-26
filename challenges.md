@@ -124,7 +124,7 @@ The last surviving message on her workstation contained only these words:
 ### Submit Your Flag
 
 {::nomarkdown}
-<form id="challenge-form" action="https://formspree.io" method="POST" class="challenge-form">
+<form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
   <label for="name">Your Name</label>
   <input type="text" id="name" name="name" placeholder="e.g., hacker123" required>
 
