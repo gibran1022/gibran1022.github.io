@@ -1,10 +1,14 @@
+
 ---
 ---
 
-@import url('https://googleapis.com');
+@import url('https://fonts.googleapis.com');
 @import "minima";
 
-/* Exact dark charcoal theme + thicker typography */
+/* =================================
+   GENERAL THEME
+================================= */
+
 body {
   background-color: #18181b;
   color: #e4e4e7;
@@ -18,13 +22,18 @@ h1, h2, h3, h4, .post-title {
   letter-spacing: -0.02em;
 }
 
+/* =================================
+   HEADER & NAVIGATION
+================================= */
+
 .site-header {
   background-color: #18181b;
   border-top: none;
   border-bottom: 1px solid #27272a;
 }
 
-.site-title, .site-title:visited {
+.site-title,
+.site-title:visited {
   color: #e4e4e7;
   font-weight: 700;
 }
@@ -33,6 +42,17 @@ h1, h2, h3, h4, .post-title {
   color: #e4e4e7;
   font-weight: 600;
 }
+
+.site-header .wrapper {
+  max-width: 1200px !important;
+  width: 100%;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+/* =================================
+   LINKS
+================================= */
 
 a {
   color: #60a5fa;
@@ -43,7 +63,10 @@ a:visited {
   color: #93c5fd;
 }
 
-/* Clean dark code blocks (smooth scrolling + thicker monospace font) */
+/* =================================
+   CODE BLOCKS
+================================= */
+
 pre,
 .highlight,
 .highlighter-rouge .highlight,
@@ -67,8 +90,8 @@ pre code,
   font-weight: 500;
 }
 
-/* Inline single-backtick code */
-p code, li code {
+p code,
+li code {
   background-color: #27272a;
   border: 1px solid #3f3f46;
   border-radius: 4px;
@@ -78,37 +101,65 @@ p code, li code {
   font-weight: 600;
 }
 
-/* Readable dark-mode syntax highlighting colors */
-.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .ow {
+/* Syntax highlighting */
+
+.highlight .k,
+.highlight .kd,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr,
+.highlight .kt,
+.highlight .ow {
   color: #ff7b72 !important;
   font-weight: 600;
 }
-.highlight .nf, .highlight .fm {
+
+.highlight .nf,
+.highlight .fm {
   color: #d2a8ff !important;
   font-weight: 600;
 }
-.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .se, .highlight .sh, .highlight .si, .highlight .sx, .highlight .sr {
+
+.highlight .s,
+.highlight .s1,
+.highlight .s2,
+.highlight .sb,
+.highlight .sc,
+.highlight .sd,
+.highlight .se,
+.highlight .sh,
+.highlight .si,
+.highlight .sx,
+.highlight .sr {
   color: #a5d6ff !important;
 }
-.highlight .nb, .highlight .bp, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .mo, .highlight .kc {
+
+.highlight .nb,
+.highlight .bp,
+.highlight .mi,
+.highlight .mf,
+.highlight .mh,
+.highlight .mo,
+.highlight .kc {
   color: #79c0ff !important;
 }
-.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs {
+
+.highlight .c,
+.highlight .c1,
+.highlight .cm,
+.highlight .cs {
   color: #8b949e !important;
 }
-.highlight .o, .highlight .p {
+
+.highlight .o,
+.highlight .p {
   color: #e4e4e7 !important;
 }
 
-/* Push header title further left and navigation links further right */
-.site-header .wrapper {
-  max-width: 1200px !important;
-  width: 100%;
-  padding-left: 40px;
-  padding-right: 40px;
-}
+/* =================================
+   HOME PAGE
+================================= */
 
-/* Center ONLY the welcome paragraph near the top */
 .home > p:first-of-type {
   text-align: center;
   margin-top: 20px;
@@ -118,7 +169,10 @@ p code, li code {
   color: #e4e4e7;
 }
 
-/* Reference-style post list layout */
+/* =================================
+   POST LIST
+================================= */
+
 .post-list {
   list-style: none;
   margin-left: 0;
@@ -134,7 +188,8 @@ p code, li code {
   line-height: 1.3;
 }
 
-.post-link, .post-link:visited {
+.post-link,
+.post-link:visited {
   color: #e4e4e7 !important;
   font-size: 1.45rem;
   font-weight: 800;
@@ -161,7 +216,10 @@ p code, li code {
   display: block;
 }
 
-/* Centered flag submission form */
+/* =================================
+   FLAG SUBMISSION FORM
+================================= */
+
 .challenge-form {
   box-sizing: border-box;
   display: flex;
@@ -212,7 +270,7 @@ p code, li code {
 
 .challenge-form select {
   padding-right: 36px;
-  background-image: url("data:image/svg+xml;utf8,<svg fill='%23a1a1aa' height='20' viewBox='0 0 24 24' width='20' xmlns='http://w3.org'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23a1a1aa' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org'><path d='M7 10l5 5 5-5z'/></svg>");
   background-repeat: no-repeat;
   background-position: right 10px center;
   cursor: pointer;
@@ -248,12 +306,10 @@ p code, li code {
   background-color: #ffffff;
 }
 
-/* Hide footer and RSS subscribe link */
-.site-footer,
-.rss-subscribe {
-  display: none;
-}
-/* Collapsible challenge accordion */
+/* =================================
+   CHALLENGE ACCORDIONS
+================================= */
+
 .challenge-box {
   background-color: #1e1e24;
   border: 1px solid #2e2e36;
@@ -297,10 +353,70 @@ p code, li code {
 .challenge-box-content {
   padding: 16px 18px;
 }
-.page-content {
+
+/* =================================
+   ABOUT ME PAGE
+   Only main heading centered
+================================= */
+
+.about-page h1 {
   text-align: center;
 }
 
-.page-content .challenge-form {
+.about-page p,
+.about-page h2,
+.about-page h3 {
   text-align: left;
+}
+
+/* =================================
+   CHALLENGES PAGE
+   Center heading and description
+================================= */
+
+.challenges-page > h1,
+.challenges-page > p {
+  text-align: center;
+}
+
+.challenges-page .challenge-box {
+  text-align: left;
+}
+
+/* =================================
+   FLAG SUBMISSIONS PAGE
+   Center everything except form contents
+================================= */
+
+.submission-page {
+  text-align: center;
+}
+
+.submission-page h1,
+.submission-page p {
+  text-align: center;
+}
+
+.submission-page .challenge-form {
+  margin: 28px auto 0 !important;
+  text-align: left;
+}
+
+.submission-page .challenge-form label,
+.submission-page .challenge-form input,
+.submission-page .challenge-form select {
+  text-align: left;
+}
+
+.submission-page .challenge-form button {
+  text-align: center;
+}
+
+/* =================================
+   HIDE FOOTER
+================================= */
+
+.site-footer,
+.rss-subscribe {
+  display: none;
 }
