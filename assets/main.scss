@@ -161,14 +161,14 @@ p code, li code {
   display: block;
 }
 
-/* Sleek dark-mode challenge submission form */
+/* Centered flag submission form */
 .challenge-form {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   width: 100%;
   max-width: 520px;
-  margin-top: 28px;
+  margin: 28px auto 0 !important;
   padding: 24px;
   background-color: #1e1e24;
   border: 1px solid #2e2e36;
@@ -297,4 +297,10 @@ p code, li code {
 .challenge-box-content {
   padding: 16px 18px;
 }
+.page-content {
+  text-align: center;
+}
 
+.page-content .challenge-form {
+  text-align: left;
+}
