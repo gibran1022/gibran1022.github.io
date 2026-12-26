@@ -17,7 +17,7 @@ Think you can solve these? Submit your flag or answer below!
 <summary>Challenge 2 — Reverse Engineering (IRENE!)</summary>
 <div class="challenge-box-content" markdown="1">
 
-### Challenge 2: 3 Layers Encryption (IRENE!)
+### Challenge 2: 3 Layers Encryption
 
 **Your mission:** Reverse-engineer the encryption process and recover the flag.
 **Objective:** Submit the recovered `CTF{}` flag using the submission form below.
