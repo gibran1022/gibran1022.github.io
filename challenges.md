@@ -25,6 +25,9 @@ Think you can solve these? Submit your flag or answer below!
 
 ### Challenge Source Code
 
+<details>
+<summary>📄 Click to view C source code</summary>
+    
 ```c
 #include <stdio.h>
 #include <string.h>
@@ -61,6 +64,8 @@ int main() {
     return 0;
 }
 ```
+
+</details>
 
 <details markdown="1">
 <summary>Investigation.txt📝</summary>
