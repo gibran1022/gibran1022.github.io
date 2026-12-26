@@ -6,12 +6,18 @@ permalink: /challenges/
 
 Think you can solve these? Submit your flag or answer below!
 
+<details class="challenge-box" markdown="1">
+<summary>Challenge 1 — ASCII</summary>
+<div class="challenge-box-content" markdown="1">
+    
 ### Challenge 1: ASCII
 
 ```text
 105, 126, 108, 81, 108, 102, 107, 109, 117,
 99, 121, 117, 105, 101, 101, 102, 87
 ```
+
+</details>
 
 <details class="challenge-box" markdown="1">
 <summary>Challenge 2 — Reverse Engineering</summary>
