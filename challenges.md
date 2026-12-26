@@ -25,16 +25,6 @@ The provided C source code only reveals the third encryption layer. The remainin
 
 **Objective:** Submit the recovered `CTF{}` flag using the submission form below.
 
-### Concepts Used
-
-| Concept | Category |
-|---|---|
-| XOR encryption 🔐 | Cryptography |
-| Hexadecimal encoding 🔣 | Data Encoding |
-| Changing XOR key 🔑 | Symmetric Encryption |
-| Password condition ⚙️ | Reverse Engineering |
-| Program analysis 🔢 | Binary Analysis |
-
 ### Challenge Source Code
 
 ```c
