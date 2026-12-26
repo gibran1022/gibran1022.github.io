@@ -135,7 +135,7 @@ Irene's friend keep saying:
 </div>
 </details>
 
----
+
 
 ### Submit Your Flag
 
@@ -156,7 +156,7 @@ Irene's friend keep saying:
   <button type="submit">Submit Answer</button>
   <div id="flag-status" class="flag-status"></div>
 </form>
-{:/nomarkdown}
+
 
 <script>
 
