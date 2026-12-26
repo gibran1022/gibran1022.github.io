@@ -85,6 +85,10 @@ Investigators recovered several notes from her workstation.
 
 Irene had a strange attachment to the number 42. She once said it was the answer to almost everything.
 
+Irene likes to shift the letter i using a caesar cipher.
+
+She is soo obsessed with 3 Layer encryption.
+
 Her old workstation was registered under the username `IRENE_07`.
 
 She frequently mentioned her brother, whose name was Daniel. His birthday was June 18.
