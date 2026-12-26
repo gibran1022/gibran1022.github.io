@@ -20,6 +20,7 @@ Think you can solve these? Submit your flag or answer below!
 ### Challenge 2: 3 Layers Encryption
 
 **Your mission:** Reverse-engineer the encryption process and recover the flag.
+
 **Objective:** Submit the recovered `CTF{}` flag using the submission form below.
 
 ### Challenge Source Code
