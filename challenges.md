@@ -61,34 +61,52 @@ int main() {
 }
 ```
 
-Below is the full encryption logic, with all three steps combined into one script.
-
 <details markdown="1">
-<summary>📄 View encryption reference (C source)</summary>
+<summary>Investigation.txt (C source)</summary>
 
-```c
-#include <stdio.h>
-#include <string.h>
 
-int main() {
-    unsigned char F[] = { // EMPTY ON PURPOSE };
-    unsigned char key[] = "";
-    int length = sizeof(F);
-    int keyLength = strlen((char *)key);
+**CLASSIFIED INTERNAL INVESTIGATION**
 
-    printf("Encrypted payload [L3]:\n");
-    for (int i = 0; i < length; i++) {
-        unsigned char layer1 = F[i] + i;
-        unsigned char layer2 = layer1 ^ key[i % keyLength];
-        unsigned char layer3 = layer2 ^ (0x5A + i * 3);
-        printf("%02X", layer3);
-        if (i % 4 == 3) printf("-");
-    }
-    printf("\n");
-    printf("Integrity check: UNKNOWN\n");
-    return 0;
-}
-```
+**Case ID:** IR-0726  
+**Subject:** Irene's Missing Archive  
+**Status:** Unresolved
+
+On October 14, an employee named Irene disappeared from the research department's internal network. Before leaving, she sent one final message to a colleague.
+
+The message read:
+
+*"People keep looking for the password in obvious places. They check birthdays, employee numbers, and even the names of people I used to work with. It's amusing, really."*
+
+Investigators recovered several notes from her workstation.
+
+---
+
+**Personal Notes**
+
+Irene had a strange attachment to the number 42. She once said it was the answer to almost everything.
+
+Her old workstation was registered under the username `IRENE_07`.
+
+She frequently mentioned her brother, whose name was Daniel. His birthday was June 18.
+
+A sticky note beside her monitor contained the following:
+
+`BLUE – 17 – WINTER – DANIEL`
+
+Another recovered document mentioned that her first project was called *Project Eclipse*, which began in 2021.
+
+However, a colleague recalled Irene repeatedly saying:
+
+*"Six characters. No spaces. An exclamation mark at the end. If you know where to look, you'll know what I mean."*
+
+The last surviving message on her workstation contained only these words:
+
+**"A name, repeated in the archive, is not necessarily the answer. Look at what I left behind."**
+
+---
+
+**End of recovered document.**
+
 
 </details>
 
