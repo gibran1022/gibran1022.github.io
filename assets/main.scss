@@ -429,3 +429,22 @@ li code {
 .post:has(.about-page) .post-title {
     text-align: center !important;
 }
+
+/* =================================
+   CHALLENGES PAGE WIDTH
+================================= */
+
+.page-content:has(.challenges-page) > .wrapper {
+  max-width: 1000px !important;
+  width: calc(100% - 40px);
+  box-sizing: border-box;
+}
+
+.challenges-page {
+  width: 100%;
+}
+
+.challenges-page .challenge-box {
+  width: 100%;
+  box-sizing: border-box;
+}
