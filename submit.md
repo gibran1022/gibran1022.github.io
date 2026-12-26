@@ -120,9 +120,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   });
 
-  </div>
 
 });
 
 </script>
 {:/nomarkdown}
+
+  </div>
