@@ -138,7 +138,6 @@ Irene's friend keep saying:
 </details>
 
 </div>
-
-</div>
 </details>
+</div>
 
