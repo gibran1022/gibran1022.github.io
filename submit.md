@@ -1,11 +1,10 @@
 ---
 layout: page
-title: Submit Your Flag
+title: Flag submissions
 permalink: /submit/
 ---
 
-### Submit Your Flag
-Hi! This is where you submit you'r CTF Flags.
+Hi! This is where you submit CTF Flags.
 
 {::nomarkdown}
 <form id="challenge-form" action="https://formspree.io/f/xnpvozny" method="POST" class="challenge-form">
@@ -123,5 +122,3 @@ document.addEventListener("DOMContentLoaded", () => {
 
 </script>
 {:/nomarkdown}
-
-if i put this entire code in a separte md file for people to submit will it work?
