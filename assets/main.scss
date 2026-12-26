@@ -419,3 +419,8 @@ li code {
 .rss-subscribe {
   display: none;
 }
+
+/* Center the automatically generated page title */
+.page-content:has(.submission-page) .post-title {
+  text-align: center !important;
+}
