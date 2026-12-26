@@ -12,6 +12,8 @@ Think you can solve these? Submit your flag or answer below!
     
 ### Challenge 1: ASCII
 
+Use the following ASCII to recover the Flag.
+
 105, 126, 108, 81, 108, 102, 107, 109, 117,
 99, 121, 117, 105, 101, 101, 102, 87
 
